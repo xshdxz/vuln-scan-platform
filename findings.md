@@ -58,3 +58,6 @@
 - `.superpowers/` 作为可视化辅助缓存已加入 `.gitignore`，不纳入版本管理。
 - 已创建首个提交：`282c16f Initial project planning documents`。
 - 为稳定换行规则，新增 `.gitattributes`，将常见文本文件固定为 LF。
+- 已创建第二个提交：`a8ddfc7 Configure repository metadata`。
+- 已设置本仓库本地换行配置：`core.autocrlf=false`、`core.eol=lf`。
+- 当前 Git 状态：工作区干净，仅 `.superpowers/` 被忽略。

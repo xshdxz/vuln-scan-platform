@@ -48,3 +48,6 @@
 - 已添加 `.gitignore`，排除 `.superpowers/`、依赖目录、构建产物、环境文件、日志和本地数据库等。
 - 已创建首个提交：`282c16f Initial project planning documents`。
 - 因 Git 提示 Windows 换行转换，新增 `.gitattributes` 固定常见文本文件换行为 LF。
+- 已提交仓库元数据：`a8ddfc7 Configure repository metadata`。
+- 已设置本仓库本地换行配置：`core.autocrlf=false`、`core.eol=lf`。
+- Git 状态验证：工作区无未提交文件；仅 `.superpowers/` 作为忽略目录存在。
