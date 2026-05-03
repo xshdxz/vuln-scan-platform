@@ -11,7 +11,8 @@
 - 阶段 5：形成规划书草案并逐段确认 - complete
 - 阶段 6：写入正式规划/设计文档 - complete
 - 阶段 7：自审文档，修正歧义与遗漏 - complete
-- 阶段 8：等待用户审阅并确认下一步 - in_progress
+- 阶段 8：等待用户审阅并确认下一步 - complete
+- 阶段 9：配置 Git 并纳入版本管理 - in_progress
 
 ## 已知约束
 - 用户希望先沟通提问，制定项目开始前的规划书。
@@ -36,6 +37,7 @@
 - 规划书深度：采用开发蓝图型规划书，覆盖模块、流程、数据、接口、验收和阶段计划。
 - 正式方案：采用方案 B，企业可用型模块化 MVP，并为方案 C 的企业级能力保留升级空间。
 - 正式规划书路径：`docs/superpowers/specs/2026-05-03-web-vulnerability-scanner-platform-design.md`。
+- Git 仓库：已初始化 `main` 分支，使用本仓库本地身份 `dengx <dengx@local>`。
 
 ## 错误与处理
 | 时间 | 问题 | 处理 |

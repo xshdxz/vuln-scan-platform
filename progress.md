@@ -42,3 +42,9 @@
 - 自审发现无占位词；调整决策汇总表列名，避免“Flask 备用说明”被误读为升级项。
 - 自审完成：确认无 TODO/TBD/待定类占位词，技术栈明确包含 Python + FastAPI。
 - 当前目录不是 Git 仓库，因此无法提交规划书 commit。
+- 用户要求使用 Git 管理项目并把当前项目放入 Git。
+- 已初始化 Git 仓库，分支为 `main`。
+- 全局 Git 用户名和邮箱未配置；已设置本仓库本地提交身份为 `dengx <dengx@local>`。
+- 已添加 `.gitignore`，排除 `.superpowers/`、依赖目录、构建产物、环境文件、日志和本地数据库等。
+- 已创建首个提交：`282c16f Initial project planning documents`。
+- 因 Git 提示 Windows 换行转换，新增 `.gitattributes` 固定常见文本文件换行为 LF。

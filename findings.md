@@ -49,3 +49,12 @@
 - 第六章“安全控制、合规边界与风险限制”已获得用户确认。
 - 第七章“项目实施阶段、验收标准与后续升级路线”已获得用户确认。
 - 正式规划书已写入 `docs/superpowers/specs/2026-05-03-web-vulnerability-scanner-platform-design.md`，自审无占位词。当前目录不是 Git 仓库，因此未提交 commit。
+
+## Git 配置
+- 用户要求使用 Git 管理项目。
+- Git 版本：2.53.0.windows.1。
+- 已初始化仓库，当前分支为 `main`。
+- 全局 `user.name` 与 `user.email` 未配置；已使用本仓库本地配置 `dengx <dengx@local>`。
+- `.superpowers/` 作为可视化辅助缓存已加入 `.gitignore`，不纳入版本管理。
+- 已创建首个提交：`282c16f Initial project planning documents`。
+- 为稳定换行规则，新增 `.gitattributes`，将常见文本文件固定为 LF。
