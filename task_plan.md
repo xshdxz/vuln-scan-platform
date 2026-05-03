@@ -38,6 +38,8 @@
 - 正式方案：采用方案 B，企业可用型模块化 MVP，并为方案 C 的企业级能力保留升级空间。
 - 正式规划书路径：`docs/superpowers/specs/2026-05-03-web-vulnerability-scanner-platform-design.md`。
 - Git 仓库：已初始化 `main` 分支，使用本仓库本地身份 `dengx <dengx@local>`，本地换行策略为 `core.autocrlf=false`、`core.eol=lf`。
+- 阶段 10：创建第一阶段实施计划 - complete
+- 阶段 11：等待用户选择第一阶段执行方式 - pending
 
 ## 错误与处理
 | 时间 | 问题 | 处理 |
