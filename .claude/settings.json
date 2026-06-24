@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -Command \"Get-ChildItem 'C:\\\\Program Files\\\\Docker' -ErrorAction SilentlyContinue; Get-Service *docker* -ErrorAction SilentlyContinue | Select-Object Name, Status\")",
+      "mcp__chrome-devtools__list_pages"
+    ]
+  }
+}
